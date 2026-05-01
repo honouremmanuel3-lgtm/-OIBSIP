@@ -85,84 +85,9 @@ document.querySelectorAll('.project-card, .timeline-item, .skill-category, .stat
 // Contact Form Handling
 const contactForm = document.getElementById('contactForm');
 
-contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const subject = document.getElementById('subject').value.trim();
-    const message = document.getElementById('message').value.trim();
-
-    // Simple validation
-    if (!name || !email || !subject || !message) {
-        alert('Please fill in all fields');
-        return;
-    }
-
-    // Email validation
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-        alert('Please enter a valid email');
-        return;
-    }
-
-    // In a real application, you would send this data to a server
-    // For now, we'll just show a success message
-    console.log('Form Data:', { name, email, subject, message });
-    
-    // Show success message
-    const successMessage = document.createElement('div');
-    successMessage.style.cssText = `
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        background: linear-gradient(135deg, #667eea, #764ba2);
-        color: white;
-        padding: 20px 30px;
-        border-radius: 10px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        z-index: 9999;
-        animation: slideIn 0.3s ease forwards;
-    `;
-    successMessage.textContent = '✓ Message sent successfully! I\'ll get back to you soon.';
-    document.body.appendChild(successMessage);
-
-    // Remove message after 5 seconds
-    setTimeout(() => {
-        successMessage.style.animation = 'slideOut 0.3s ease forwards';
-        setTimeout(() => successMessage.remove(), 300);
-    }, 5000);
-
-    // Reset form
-    contactForm.reset();
-});
-
-// Add animation styles for toast messages
-const style = document.createElement('style');
-style.textContent = `
-    @keyframes slideIn {
-        from {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-        to {
-            transform: translateX(0);
-            opacity: 1;
-        }
-    }
-
-    @keyframes slideOut {
-        from {
-            transform: translateX(0);
-            opacity: 1;
-        }
-        to {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-    }
-`;
-document.head.appendChild(style);
+if (contactForm && window.formspree) {
+    formspree('initForm', { formElement: '#contactForm', formId: 'mrejbbby' });
+}
 
 // Smooth scroll for navigation links (enhanced)
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
