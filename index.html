@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="#home" class="logo">Portfolio</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="sun">☀️</span>
+                <span class="moon">🌙</span>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Emmanuel Honour Chiebuliem</span></h1>
+                <p class="hero-subtitle">Mechanical Engineering Student | Front End Developer | Creative Problem Solver | Tech Enthusiast</p>
+                <p class="hero-description">I build beautiful and functional web experiences that solve real problems.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <img src="me.jpg.jpeg" alt="Emmanuel Honour Chiebuliem" class="hero-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="me.jpg.jpeg" alt="About me photo" class="profile-photo">
+                </div>
+                <div class="about-text">
+                    <p>I'm a mechanical engineering student and front end developer with a love for creating elegant solutions to complex problems. I'm currently studying at the Federal University of Technology Owerri and I combine engineering design with modern web development.</p>
+                    <p>I have hands-on experience in CAD software and AI tool training, and I build responsive, user-friendly applications using the latest front end technologies.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>8+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image" style="background-image: url('ecommerce.jpg');"></div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured e-commerce solution with React, Node.js, and MongoDB. Features include cart management, payment integration, and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image" style="background-image: url('design.jpg');"></div>
+                    <div class="project-content">
+                        <h3>Design System</h3>
+                        <p>A comprehensive design system with reusable components, color palettes, and typography guidelines for consistent brand implementation.</p>
+                        <div class="project-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image" style="background-image: url('task.jpg');"></div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management application with real-time updates, team collaboration features, and beautiful UI.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">PWA</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image" style="background-image: url('mobile.jpg');"></div>
+                    <div class="project-content">
+                        <h3>Mobile Fitness App</h3>
+                        <p>iOS and Android fitness tracking application with workout logging, progress tracking, and social features.</p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image" style="background-image: url('brand.png');"></div>
+                    <div class="project-content">
+                        <h3>Brand Identity</h3>
+                        <p>Complete brand identity design including logo, color scheme, typography, and brand guidelines for a tech startup.</p>
+                        <div class="project-tags">
+                            <span class="tag">Branding</span>
+                            <span class="tag">Logo</span>
+                            <span class="tag">Identity</span>
+                        </div>
+                     
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image" style="background-image: url('analytics.avif');"></div>
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time analytics dashboard with interactive charts, data visualization, and custom reporting features.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Chart.js</span>
+                            <span class="tag">API</span>
+                        </div>
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                    <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Vue.js</span>
+                        <span class="skill-badge">TypeScript</span>
+                        <span class="skill-badge">Responsive Design</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Engineering Tools</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Fusion 360</span>
+                        <span class="skill-badge">SolidWorks</span>
+                        <span class="skill-badge">AutoCAD</span>
+                        <span class="skill-badge">Microsoft Excel</span>
+                        <span class="skill-badge">CAD Modeling</span>
+                        <span class="skill-badge">AI Tool Training</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Problem Solving</span>
+                        <span class="skill-badge">Team Collaboration</span>
+                        <span class="skill-badge">Communication</span>
+                        <span class="skill-badge">Project Management</span>
+                        <span class="skill-badge">Mentoring</span>
+                        <span class="skill-badge">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>B.Eng Mechanical Engineering</h3>
+                        <p class="company">Federal University of Technology Owerri | 2021 - Present</p>
+                        <p>Currently studying Mechanical Engineering while developing front end applications and applying engineering design principles to software and product solutions.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>CAD & AI Training</h3>
+                        <p class="company">Practical Training | Ongoing</p>
+                        <p>Experienced in CAD tools like Fusion 360, SolidWorks, and AutoCAD, plus AI tool training for workflow automation and design optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have a project in mind? Let's talk about it!</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <a href="mailto:honouremmanuel3@gmail.com">honouremmanuel3@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p>Port Harcourt, Nigeria</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Social</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/honouremmanuel3-lgtm" target="_blank" aria-label="GitHub">GitHub</a>
+                            <a href="https://www.linkedin.com/in/honour-emmanuel-b74133402?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                            <a href="https://twitter.com" target="_blank" aria-label="Twitter">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Emmanuel Honour Chiebuliem All rights reserved. | Crafted with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
